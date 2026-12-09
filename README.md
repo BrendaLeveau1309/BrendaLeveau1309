@@ -67,10 +67,12 @@
   </tr>
 </table>
 
-</div>
-
 <p align="center">
   <img src="./Assets/pacman2.gif"
-       width="70%"
+       width="50%"
        alt="Pac-Man animated border">
 </p>
+
+</div>
+
+ 
