@@ -1,10 +1,12 @@
-Hi, I'm Brenda! 👋🐱
+<h2 align="center">Hi, I'm Brenda! 👋🐱</h2>
 
-💜 Passionate about building technological solutions, exploring new technologies and transforming ideas into useful applications.
-🎓 Information Systems Engineering student.
-💻 Interested in Full Stack Development, Data Analytics and Project Management.
-🚀 Working on projects that combine software engineering and innovation.
-🌱 Always learning and improving my skills.
+<p align="center">
+  💜 Passionate about technology, software development, and creating innovative solutions.<br>
+  🎓 Information Systems Engineering student.<br>
+  💻 Interested in Full Stack Development, Data Analytics, and Project Management.<br>
+  🚀 Exploring new technologies and building projects that turn ideas into practical solutions.<br>
+  🌱 Constantly learning, growing, and improving my technical skills.
+</p>
 
 ## Programming Languages
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -30,9 +32,7 @@ Hi, I'm Brenda! 👋🐱
 [![DevWrapped 3D Stats - @BrendaLeveau1309](https://devwrapped-3d.ai.studio/api/badge/BrendaLeveau1309?style=card)](https://devwrapped-3d.ai.studio/?card=card_ihloy1p3_mtpgpgqy&user=BrendaLeveau1309)
 
 <p align="center">
-  <img src="https://media.tenor.com/9152330145259610650/tenor.gif"
-       width="180"
-       alt="Bongo Cat tapping">
+  <img src="./Assets/bongo-cat.gif" width="180" alt="Bongo Cat tapping">
 </p>
 
 🌐 Let's Connect!
