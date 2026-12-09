@@ -40,9 +40,20 @@
   <img src="https://streak-stats.demolab.com?user=BrendaLeveau1309&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
 </p>
 
-<table width="100%">
+
+<h2 align="center">🎀 My Contribution Journey</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BrendaLeveau1309/BrendaLeveau1309/output/github-snake.svg"
+       width="100%"
+       alt="Pink GitHub Contribution Snake"/>
+</p>
+
+<div align="center">
+
+<table width="80%">
   <tr>
-    <td width="75%" align="left" valign="middle">
+    <td width="70%" align="center" valign="middle">
       <h3>🌐 Let's Connect!</h3>
       📩 <b>Email:</b>
       <a href="mailto:brenda.lv1309@gmail.com">brenda.lv1309@gmail.com</a>
@@ -50,8 +61,10 @@
       💼 <b>LinkedIn:</b>
       <a href="TU_LINKEDIN">Let's connect!</a>
     </td>
-    <td width="25%" align="right" valign="middle">
+    <td width="30%" align="center" valign="middle">
       <img src="./Assets/cute-cha-pri.gif" width="180" alt="Cute cat">
     </td>
   </tr>
 </table>
+
+</div>
