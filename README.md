@@ -9,10 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="./Assets/bongocat.gif" 
-       width="150" 
-       alt="Bongo Cat tapping">
+  <img src="./Assets/imaginarystory-bongo-cat.gif" width="280" alt="Bongo Cat tapping">
 </p>
+
 
 ## Programming Languages
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -37,6 +36,19 @@
 
 [![DevWrapped 3D Stats - @BrendaLeveau1309](https://devwrapped-3d.ai.studio/api/badge/BrendaLeveau1309?style=card)](https://devwrapped-3d.ai.studio/?card=card_ihloy1p3_mtpgpgqy&user=BrendaLeveau1309)
 
-
-🌐 Let's Connect! <br>
-📩 Email: brenda.lv1309@gmail.com
+<table>
+  <tr>
+    <td width="65%">
+      <h3>🌐 Let's Connect!</h3>
+      📩 <b>Email:</b>
+      <a href="mailto:brenda.lv1309@gmail.com">
+        brenda.lv1309@gmail.com
+      </a>
+      <br><br>
+      💼 <b>LinkedIn:</b> Let's connect!
+    </td>
+    <td width="35%" align="center">
+      <img src="./Assets/cute-cha-pri.gif" width="180" alt="Cute cat">
+    </td>
+  </tr>
+</table>
