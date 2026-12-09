@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./Assets/imaginarystory-bongo-cat.gif" 
+  <img src="./Assets/bongocat.gif" 
        width="150" 
        alt="Bongo Cat tapping">
 </p>
