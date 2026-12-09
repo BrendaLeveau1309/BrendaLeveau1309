@@ -72,6 +72,6 @@
 <p align="center">
   <img src="./Assets/pacman2.gif"
        width="100%"
-       height="35"
+       height="60"
        alt="Pac-Man animated border">
 </p>
