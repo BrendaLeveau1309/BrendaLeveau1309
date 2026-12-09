@@ -36,16 +36,17 @@
 
 [![DevWrapped 3D Stats - @BrendaLeveau1309](https://devwrapped-3d.ai.studio/api/badge/BrendaLeveau1309?style=card)](https://devwrapped-3d.ai.studio/?card=card_ihloy1p3_mtpgpgqy&user=BrendaLeveau1309)
 
-<table width="100%" style="width:100%;">
+<table width="100%">
   <tr>
-    <td width="75%" align="left">
+    <td width="75%" align="left" valign="middle">
       <h3>🌐 Let's Connect!</h3>
       📩 <b>Email:</b>
       <a href="mailto:brenda.lv1309@gmail.com">brenda.lv1309@gmail.com</a>
       <br><br>
-      💼 <b>LinkedIn:</b> Let's connect!
+      💼 <b>LinkedIn:</b>
+      <a href="TU_LINKEDIN">Let's connect!</a>
     </td>
-    <td width="25%" align="right">
+    <td width="25%" align="right" valign="middle">
       <img src="./Assets/cute-cha-pri.gif" width="180" alt="Cute cat">
     </td>
   </tr>
