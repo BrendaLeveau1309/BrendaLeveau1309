@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./Assets/imaginarystory-bongo-cat.gif" width="280" alt="Bongo Cat tapping">
+  <img src="./Assets/imaginarystory-bongo-cat.gif" width="300" alt="Bongo Cat tapping">
 </p>
 
 
@@ -35,10 +35,9 @@
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) 
 
 [![DevWrapped 3D Stats - @BrendaLeveau1309](https://devwrapped-3d.ai.studio/api/badge/BrendaLeveau1309?style=card)](https://devwrapped-3d.ai.studio/?card=card_ihloy1p3_mtpgpgqy&user=BrendaLeveau1309)
-
-<table>
+<table width="100%">
   <tr>
-    <td width="65%">
+    <td width="70%" align="left">
       <h3>🌐 Let's Connect!</h3>
       📩 <b>Email:</b>
       <a href="mailto:brenda.lv1309@gmail.com">
@@ -47,8 +46,10 @@
       <br><br>
       💼 <b>LinkedIn:</b> Let's connect!
     </td>
-    <td width="35%" align="center">
+    <td width="30%" align="center">
       <img src="./Assets/cute-cha-pri.gif" width="180" alt="Cute cat">
     </td>
+  </tr>
+</table> 
   </tr>
 </table>
