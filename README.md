@@ -8,6 +8,12 @@
   🌱 Constantly learning, growing, and improving my technical skills.
 </p>
 
+<p align="center">
+  <img src="./Assets/imaginarystory-bongo-cat.gif" 
+       width="150" 
+       alt="Bongo Cat tapping">
+</p>
+
 ## Programming Languages
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -31,9 +37,6 @@
 
 [![DevWrapped 3D Stats - @BrendaLeveau1309](https://devwrapped-3d.ai.studio/api/badge/BrendaLeveau1309?style=card)](https://devwrapped-3d.ai.studio/?card=card_ihloy1p3_mtpgpgqy&user=BrendaLeveau1309)
 
-<p align="center">
-  <img src="./Assets/bongo-cat.gif" width="180" alt="Bongo Cat tapping">
-</p>
 
-🌐 Let's Connect!
+🌐 Let's Connect! <br>
 📩 Email: brenda.lv1309@gmail.com
